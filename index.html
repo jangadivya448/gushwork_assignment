@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mangalam HDPE Pipes — Premium HDPE Pipes &amp; Coils</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- =====================================================
+       NAVBAR — always visible at top of page (static position).
+       Becomes sticky (fixed) after user scrolls past first fold:
+       slides in on scroll-up, slides out on scroll-down.
+    ====================================================== -->
+    <header class="sticky-header" id="stickyHeader" role="banner">
+      <div class="header-inner">
+        <a href="/" class="logo" aria-label="Mangalam HDPE Pipes — Home">
+          <!-- ASSET NEEDED: assets/logo.png -->
+          <img src="assets/logo.png" alt="Mangalam HDPE Pipes" />
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About Us</a>
+          <div class="nav-dropdown">
+            <button
+              class="nav-link nav-link--btn"
+              aria-haspopup="true"
+              aria-expanded="false"
+              id="productsBtn"
+            >
+              Products
+              <svg class="chevron-icon" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="dropdown-menu" role="menu" aria-labelledby="productsBtn">
+              <a href="#" role="menuitem">HDPE Pipes</a>
+              <a href="#" role="menuitem">HDPE Coils</a>
+              <a href="#" role="menuitem">Fittings &amp; Accessories</a>
+            </div>
+          </div>
+          <a href="#contact" class="btn-contact">Contact Us</a>
+        </nav>
+
+        <!-- Hamburger (mobile only) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile nav drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#about">About Us</a>
+      <a href="#">HDPE Pipes</a>
+      <a href="#">HDPE Coils</a>
+      <a href="#">Fittings &amp; Accessories</a>
+      <a href="#contact" class="mobile-contact">Contact Us</a>
+    </nav>
+
+    <!-- =====================================================
+       MAIN CONTENT
+    ====================================================== -->
+    <main>
+      <!-- =====================================================
+         HERO / PRODUCT DETAIL FOLD
+    ====================================================== -->
+      <section class="hero-section" id="hero">
+        <div class="hero-content-wrap">
+          <!-- Breadcrumb navigation -->
+          <nav class="breadcrumb" aria-label="You are here">
+            <a href="#">Products</a>
+            <span class="breadcrumb-sep" aria-hidden="true">›</span>
+            <span class="breadcrumb-current">Two For One Twister</span>
+          </nav>
+
+          <!-- Main two-column layout -->
+          <div class="hero-grid">
+            <!-- ── LEFT: Image Carousel ── -->
+            <div class="carousel-section">
+              <!-- Main image + zoom area -->
+              <div class="carousel-main-wrap" id="carouselWrap">
+                <div class="carousel-main" id="carouselMain">
+                  <!-- Main large product image -->
+                  <!-- ASSET NEEDED: assets/product-1.jpg through product-6.jpg -->
+                  <img
+                    src="assets/product-1.jpg"
+                    alt="Product image 1"
+                    class="carousel-main-img"
+                    id="mainCarouselImg"
+                  />
+                  <!-- Zoom lens overlay (shown on hover) -->
+                  <div class="zoom-lens" id="zoomLens" aria-hidden="true"></div>
+                </div>
+
+                <!-- Zoom result panel — shown to the right on hover -->
+                <div
+                  class="zoom-result"
+                  id="zoomResult"
+                  aria-hidden="true"
+                  role="img"
+                  aria-label="Zoomed product view"
+                ></div>
+
+                <!-- PREV arrow button → ← style -->
+                <button class="carousel-btn carousel-btn--prev" id="prevBtn" aria-label="Previous image">
+                  <svg width="28" height="14" viewBox="0 0 28 14" fill="none" aria-hidden="true">
+                    <!-- horizontal line -->
+                    <line x1="26" y1="7" x2="2" y2="7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <!-- arrowhead pointing left -->
+                    <path d="M8 1L2 7L8 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+
+                <!-- NEXT arrow button → → style -->
+                <button class="carousel-btn carousel-btn--next" id="nextBtn" aria-label="Next image">
+                  <svg width="28" height="14" viewBox="0 0 28 14" fill="none" aria-hidden="true">
+                    <!-- horizontal line -->
+                    <line x1="2" y1="7" x2="26" y2="7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <!-- arrowhead pointing right -->
+                    <path d="M20 1L26 7L20 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+              <!-- /carousel-main-wrap -->
+
+              <!-- Thumbnail strip -->
+              <div class="carousel-thumbs" id="carouselThumbs" role="list" aria-label="Product image thumbnails">
+                <div class="thumb active" data-index="0" role="listitem" tabindex="0" aria-label="View image 1">
+                  <img src="assets/product-1.jpg" alt="" aria-hidden="true" />
+                </div>
+                <div class="thumb" data-index="1" role="listitem" tabindex="0" aria-label="View image 2">
+                  <img src="assets/product-2.jpg" alt="" aria-hidden="true" />
+                </div>
+                <div class="thumb" data-index="2" role="listitem" tabindex="0" aria-label="View image 3">
+                  <img src="assets/product-3.jpg" alt="" aria-hidden="true" />
+                </div>
+                <div class="thumb" data-index="3" role="listitem" tabindex="0" aria-label="View image 4">
+                  <img src="assets/product-4.jpg" alt="" aria-hidden="true" />
+                </div>
+                <div class="thumb" data-index="4" role="listitem" tabindex="0" aria-label="View image 5">
+                  <img src="assets/product-5.jpg" alt="" aria-hidden="true" />
+                </div>
+                <div class="thumb" data-index="5" role="listitem" tabindex="0" aria-label="View image 6">
+                  <img src="assets/product-6.jpg" alt="" aria-hidden="true" />
+                </div>
+              </div>
+              <!-- /carousel-thumbs -->
+            </div>
+            <!-- /carousel-section -->
+
+            <!-- ── RIGHT: Product Information ── -->
+            <div class="product-info">
+              <!-- Cert badges -->
+              <div class="cert-badges" role="list" aria-label="Product certifications">
+                <span class="cert-badge" role="listitem">
+                  <img src="assets/bis-icon.png" alt="" class="cert-icon" aria-hidden="true"/>
+                  BIS Certified
+                </span>
+                <span class="cert-badge" role="listitem">
+                  <img src="assets/iso-icon.png" alt="" class="cert-icon" aria-hidden="true"/>
+                  ISO Certified
+                </span>
+                <span class="cert-badge" role="listitem">
+                  <img src="assets/ce-icon.png" alt="" class="cert-icon" aria-hidden="true"/>
+                  CE Certified
+                </span>
+              </div>
+
+              <!-- Product heading -->
+              <h1 class="product-title">
+                Premium HDPE Pipes &amp; Coils for Modern Infrastructure
+              </h1>
+
+              <!-- Features -->
+              <ul class="feature-list" aria-label="Key product features">
+                <li>Leak-Proof Fusion Joints</li>
+                <li>Chemical Resistance</li>
+                <li>50+ Year Service Life</li>
+                <li>Flexible Installation</li>
+                <li>UV &amp; Weather Resistant</li>
+              </ul>
+
+              <!-- Price / shipping info card -->
+              <div class="price-card">
+                <p class="price-label">Price Range</p>
+                <p class="price-value">&#8377;4,80,000 - 7,90,000</p>
+                <div class="price-tags">
+                  <span class="price-tag price-tag--yellow">Shipping: 6-12 days</span>
+                  <span class="price-tag price-tag--yellow">Returns: Within 7 days</span>
+                </div>
+                <div class="price-tags">
+                  <span class="price-tag price-tag--grey">Certifications: ISO, BIS Certified</span>
+                </div>
+              </div>
+
+              <!-- CTAs -->
+              <div class="cta-buttons">
+                <a href="#contact" class="btn-primary">Get Custom Quote</a>
+                <a href="#specs" class="btn-outline">
+                  View Technical Specs
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M5 9L9 5M9 5H5.5M9 5V8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <!-- /product-info -->
+
+          </div>
+          <!-- /hero-grid -->
+
+          <!-- Trust bar -->
+          <div class="trust-bar">
+            <p class="trust-label">Trusted by Hundreds of Companies Globally</p>
+            <div class="trust-logos">
+              <img src="assets/trust-logo-1.png" alt="Partner 1" class="trust-logo"/>
+              <img src="assets/trust-logo-2.png" alt="Partner 2" class="trust-logo"/>
+              <img src="assets/trust-logo-3.png" alt="Partner 3" class="trust-logo"/>
+              <img src="assets/trust-logo-4.png" alt="Partner 4" class="trust-logo"/>
+              <img src="assets/trust-logo-5.png" alt="Partner 5" class="trust-logo"/>
+              <img src="assets/trust-logo-6.png" alt="Partner 6" class="trust-logo"/>
+            </div>
+          </div>
+
+        </div>
+        <!-- /hero-content-wrap -->
+      </section>
+
+      <!-- =====================================================
+         SECOND SECTION (placeholder — add your real content here)
+         This gives the page enough height to test sticky header behaviour.
+         Remove or replace once real sections are added.
+    ====================================================== -->
+      <section class="placeholder-section" id="about">
+        <div class="placeholder-inner">
+          <h2>About Mangalam HDPE Pipes</h2>
+          <p>
+            This is a placeholder section. Replace with your real content.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+      /* ── Hamburger toggle ── */
+      const hamburger = document.getElementById('hamburger');
+      const mobileNav = document.getElementById('mobileNav');
+
+      hamburger.addEventListener('click', () => {
+        const isOpen = mobileNav.classList.toggle('open');
+        hamburger.classList.toggle('open', isOpen);
+        hamburger.setAttribute('aria-expanded', isOpen);
+      });
+
+      /* Close mobile nav when a link inside it is clicked */
+      mobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.remove('open');
+          hamburger.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+        });
+      });
+    </script>
+  </body>
+</html>
